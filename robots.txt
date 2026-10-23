@@ -1,0 +1,10 @@
+# 네이버 검색로봇(Yeti)과 일반 검색로봇 모두 전체 문서를 수집할 수 있습니다.
+User-agent: Yeti
+Allow: /
+Disallow: /404.html
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://payromax.payro.net/sitemap.xml
