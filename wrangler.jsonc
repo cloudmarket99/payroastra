@@ -1,7 +1,7 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "payromax1024",
-  "compatibility_date": "2026-10-24",
+  "compatibility_date": "2026-10-19",
   "observability": {
     "enabled": true
   },
